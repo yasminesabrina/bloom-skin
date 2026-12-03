@@ -206,3 +206,10 @@ footer a {
 footer a:hover {
     color: #D99AAE;
 }
+.github {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: #69454E;
+    text-decoration: none;
+}
